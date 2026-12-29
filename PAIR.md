@@ -26,3 +26,4 @@
 - pair note 25
 - pair note 26
 - pair note 27
+- pair note 28
